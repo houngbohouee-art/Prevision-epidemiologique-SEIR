@@ -81,7 +81,6 @@ S_sol = Y_sol(:,1);
 E_sol = Y_sol(:,2);
 I_sol = Y_sol(:,3);
 R_sol = Y_sol(:,4);
-
 % (b) Traçé des courbes
 fprintf('(b) Tracé des courbes\n')
 figure('Name','Q2 - Solution SEIR','NumberTitle','off');
